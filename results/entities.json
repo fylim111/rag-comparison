@@ -1,0 +1,3631 @@
+[
+  {
+    "recipe_id": 0,
+    "name": "Apple-Cranberry Crostada",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "granny smith apples",
+        "macintosh apples",
+        "sugar",
+        "dried cranberries",
+        "puff pastry",
+        "egg white"
+      ],
+      "techniques": [
+        "cook",
+        "cover",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 1,
+    "name": "Apple Pie by Grandma Ople",
+    "entities": {
+      "ingredients": [
+        "granny smith apples",
+        "unsalted butter",
+        "all-purpose flour",
+        "white sugar",
+        "brown sugar",
+        "water",
+        "double-crust pie pastry"
+      ],
+      "techniques": [
+        "peel",
+        "core",
+        "slice",
+        "melt",
+        "stir",
+        "cook",
+        "boil",
+        "simmer",
+        "press"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 2,
+    "name": "Sarah's Homemade Applesauce",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "water",
+        "white sugar",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "combine",
+        "cook",
+        "mash"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 3,
+    "name": "Apple Crisp",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "white sugar",
+        "flour",
+        "ground cinnamon",
+        "water",
+        "oats",
+        "brown sugar",
+        "baking powder",
+        "baking soda",
+        "butter"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 4,
+    "name": "Apple Pie Filling",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "lemon juice",
+        "water",
+        "white sugar",
+        "cornstarch",
+        "ground cinnamon",
+        "salt",
+        "ground nutmeg"
+      ],
+      "techniques": [
+        "toss",
+        "boil",
+        "simmer"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 5,
+    "name": "Easy Apple Crisp with Oat Topping",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "white sugar",
+        "ground cinnamon",
+        "brown sugar",
+        "old-fashioned oats",
+        "all-purpose flour",
+        "cold butter"
+      ],
+      "techniques": [
+        "preheat",
+        "toss",
+        "mix",
+        "cut in",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 6,
+    "name": "Easy Apple Cider",
+    "entities": {
+      "ingredients": [
+        "apple cider",
+        "cinnamon sticks",
+        "allspice",
+        "cloves",
+        "brown sugar"
+      ],
+      "techniques": [
+        "combine",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 7,
+    "name": "Apple-Cranberry Crisp",
+    "entities": {
+      "ingredients": [
+        "granny smith apples",
+        "cranberries",
+        "white sugar",
+        "ground cinnamon",
+        "ground nutmeg",
+        "oats",
+        "flour",
+        "brown sugar",
+        "butter",
+        "pecans"
+      ],
+      "techniques": [
+        "bake",
+        "mix"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 8,
+    "name": "Old-Fashioned Apple Dumplings",
+    "entities": {
+      "ingredients": [
+        "pastry",
+        "granny smith apples",
+        "butter",
+        "brown sugar",
+        "ground cinnamon",
+        "ground nutmeg",
+        "water",
+        "white sugar",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "bake",
+        "roll",
+        "cut"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 9,
+    "name": "Southern Fried Apples",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "white sugar",
+        "ground cinnamon",
+        "granny smith apples"
+      ],
+      "techniques": [
+        "melt",
+        "stir",
+        "cook"
+      ],
+      "cuisines": [
+        "Southern"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 10,
+    "name": "Apple Turnovers",
+    "entities": {
+      "ingredients": [
+        "lemon juice",
+        "water",
+        "granny smith apples",
+        "butter",
+        "brown sugar",
+        "ground cinnamon",
+        "cornstarch",
+        "frozen puff pastry sheets",
+        "confectioners' sugar",
+        "milk",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "combine",
+        "melt",
+        "cook",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 11,
+    "name": "Apple Crisp - Perfect and Easy",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "all-purpose flour",
+        "white sugar",
+        "ground cinnamon",
+        "salt",
+        "butter"
+      ],
+      "techniques": [
+        "bake",
+        "sift",
+        "cut in"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 12,
+    "name": "The Best Caramel Apples",
+    "entities": {
+      "ingredients": [
+        "tart apples",
+        "wooden chopsticks",
+        "brown sugar",
+        "sweetened condensed milk",
+        "light corn syrup",
+        "butter",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "boil",
+        "dip",
+        "dry",
+        "insert",
+        "line",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 13,
+    "name": "Mulligatawny Soup",
+    "entities": {
+      "ingredients": [
+        "onion",
+        "celery",
+        "carrot",
+        "butter",
+        "all-purpose flour",
+        "curry powder",
+        "chicken broth",
+        "apple",
+        "white rice",
+        "chicken breast",
+        "dried thyme",
+        "salt",
+        "black pepper",
+        "heavy cream"
+      ],
+      "techniques": [
+        "saut\u00e9",
+        "cook",
+        "boil",
+        "simmer"
+      ],
+      "cuisines": [
+        "Indian"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 14,
+    "name": "Sauteed Apples",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "apples",
+        "water",
+        "cornstarch",
+        "brown sugar",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "saut\u00e9",
+        "mix",
+        "boil"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 15,
+    "name": "Homemade Apple Cider",
+    "entities": {
+      "ingredients": [
+        "apple",
+        "water",
+        "white sugar",
+        "ground cinnamon",
+        "ground allspice"
+      ],
+      "techniques": [
+        "boil",
+        "simmer",
+        "strain"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 16,
+    "name": "Canned Apple Pie Filling",
+    "entities": {
+      "ingredients": [
+        "white sugar",
+        "cornstarch",
+        "ground cinnamon",
+        "ground nutmeg",
+        "water",
+        "salt",
+        "lemon juice",
+        "yellow food coloring",
+        "apples"
+      ],
+      "techniques": [
+        "mix",
+        "boil",
+        "sterilize",
+        "pack"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 17,
+    "name": "Easy Apple Pie",
+    "entities": {
+      "ingredients": [
+        "pastry",
+        "white sugar",
+        "ground cinnamon",
+        "apples",
+        "butter"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 18,
+    "name": "Apple Crumb Pie",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "lemon juice",
+        "white sugar",
+        "all-purpose flour",
+        "ground cinnamon",
+        "ground nutmeg",
+        "raisins",
+        "chopped walnuts",
+        "brown sugar",
+        "butter"
+      ],
+      "techniques": [
+        "mix",
+        "toss",
+        "transfer",
+        "blend"
+      ],
+      "cuisines": [
+        "American"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 19,
+    "name": "Caramel Apples",
+    "entities": {
+      "ingredients": [
+        "apple",
+        "wooden craft stick",
+        "cooking spray",
+        "caramel",
+        "milk"
+      ],
+      "techniques": [
+        "microwave",
+        "roll"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 20,
+    "name": "German Apple Cake",
+    "entities": {
+      "ingredients": [
+        "vegetable oil",
+        "eggs",
+        "white sugar",
+        "vanilla extract",
+        "all-purpose flour",
+        "ground cinnamon",
+        "baking soda",
+        "salt",
+        "apples"
+      ],
+      "techniques": [
+        "preheat",
+        "grease",
+        "mix",
+        "stir",
+        "fold"
+      ],
+      "cuisines": [
+        "german"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 21,
+    "name": "Awesome Sausage, Apple and Cranberry Stuffing",
+    "entities": {
+      "ingredients": [
+        "white bread",
+        "whole wheat bread",
+        "ground turkey sausage",
+        "onion",
+        "celery",
+        "dried sage",
+        "dried rosemary",
+        "dried thyme",
+        "apple",
+        "dried cranberries",
+        "fresh parsley",
+        "turkey liver",
+        "turkey stock",
+        "unsalted butter"
+      ],
+      "techniques": [
+        "bake",
+        "cook",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 22,
+    "name": "Apple Hand Pies",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "green apples",
+        "brown sugar",
+        "white sugar",
+        "salt",
+        "ground cinnamon",
+        "water",
+        "prepared pie dough",
+        "egg",
+        "milk"
+      ],
+      "techniques": [
+        "melt",
+        "stir",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 23,
+    "name": "Amazing Apple Butter",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "apple juice",
+        "white sugar",
+        "apple cider vinegar",
+        "ground cinnamon",
+        "ground cloves",
+        "ground allspice"
+      ],
+      "techniques": [
+        "boil",
+        "simmer",
+        "process",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 24,
+    "name": "Easy Apple Cinnamon Muffins",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "white sugar",
+        "baking powder",
+        "ground cinnamon",
+        "salt",
+        "egg",
+        "vegetable oil",
+        "milk",
+        "apples"
+      ],
+      "techniques": [
+        "preheat",
+        "grease",
+        "stir",
+        "mix",
+        "fold",
+        "spoon"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 25,
+    "name": "Debbie's Amazing Apple Bread",
+    "entities": {
+      "ingredients": [
+        "egg",
+        "white sugar",
+        "vegetable oil",
+        "vanilla extract",
+        "apple",
+        "all-purpose flour",
+        "salt",
+        "baking powder",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "grease",
+        "beat",
+        "mix",
+        "stir",
+        "pour",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 26,
+    "name": "Mom's Apple Fritters",
+    "entities": {
+      "ingredients": [
+        "vegetable oil",
+        "all-purpose flour",
+        "white sugar",
+        "baking powder",
+        "salt",
+        "milk",
+        "eggs",
+        "apples",
+        "cinnamon sugar"
+      ],
+      "techniques": [
+        "deep-fry"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 27,
+    "name": "Easy Apple Crisp with Pie Filling",
+    "entities": {
+      "ingredients": [
+        "apple pie filling",
+        "ground cinnamon",
+        "ground nutmeg",
+        "margarine",
+        "brown sugar",
+        "all-purpose flour"
+      ],
+      "techniques": [
+        "bake",
+        "cream",
+        "cut in"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 28,
+    "name": "Apple Strudel Muffins",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "baking powder",
+        "baking soda",
+        "salt",
+        "white sugar",
+        "butter",
+        "eggs",
+        "vanilla",
+        "chopped apples",
+        "brown sugar",
+        "cinnamon"
+      ],
+      "techniques": [
+        "mix",
+        "beat",
+        "stir",
+        "spoon",
+        "cut"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 29,
+    "name": "Delicious Cinnamon Baked Apples",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "brown sugar",
+        "vanilla sugar",
+        "ground cinnamon",
+        "ground nutmeg",
+        "apples",
+        "water"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 30,
+    "name": "Waldorf Salad",
+    "entities": {
+      "ingredients": [
+        "mayonnaise",
+        "sugar",
+        "lemon juice",
+        "salt",
+        "apple",
+        "celery",
+        "walnut",
+        "raisin"
+      ],
+      "techniques": [
+        "whisk",
+        "stir",
+        "chill"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 31,
+    "name": "Microwave Baked Apples",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "brown sugar",
+        "ground cinnamon",
+        "ground nutmeg",
+        "butter"
+      ],
+      "techniques": [
+        "microwave"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 32,
+    "name": "German Apple Pancake",
+    "entities": {
+      "ingredients": [
+        "egg",
+        "unbleached all-purpose flour",
+        "sugar",
+        "baking powder",
+        "salt",
+        "milk",
+        "vanilla extract",
+        "unsalted butter",
+        "ground nutmeg",
+        "tart apple"
+      ],
+      "techniques": [
+        "combine",
+        "mix",
+        "preheat",
+        "melt",
+        "brush"
+      ],
+      "cuisines": [
+        "German"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 33,
+    "name": "Apple Cinnamon Oatmeal Muffins",
+    "entities": {
+      "ingredients": [
+        "oats",
+        "brown sugar",
+        "butter",
+        "cinnamon",
+        "flour",
+        "baking powder",
+        "baking soda",
+        "salt",
+        "applesauce",
+        "milk",
+        "oil",
+        "egg",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "mix",
+        "whisk",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 34,
+    "name": "Applesauce Pork Chops",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "apple",
+        "onion",
+        "pork chops",
+        "salt",
+        "ground black pepper",
+        "applesauce",
+        "brown sugar",
+        "ground mustard",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "saut\u00e9",
+        "bake"
+      ],
+      "cuisines": [
+        "American"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 35,
+    "name": "All-Day Apple Butter",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "white sugar",
+        "ground cinnamon",
+        "ground cloves",
+        "salt"
+      ],
+      "techniques": [
+        "slow cook",
+        "mix",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 36,
+    "name": "Easy Morning Glory Muffins",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "white sugar",
+        "baking soda",
+        "ground cinnamon",
+        "salt",
+        "shredded carrots",
+        "apple",
+        "raisins",
+        "chopped walnuts",
+        "unsweetened flaked coconut",
+        "eggs",
+        "vegetable oil",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "mix",
+        "beat",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 37,
+    "name": "Apple Oatmeal Crisp",
+    "entities": {
+      "ingredients": [
+        "brown sugar",
+        "rolled oats",
+        "all-purpose flour",
+        "butter",
+        "apples",
+        "white sugar",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 38,
+    "name": "Veronica's Apple Pancakes",
+    "entities": {
+      "ingredients": [
+        "apple",
+        "milk",
+        "butter",
+        "egg",
+        "all-purpose flour",
+        "sugar",
+        "baking powder",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "combine",
+        "sift",
+        "stir",
+        "cook",
+        "flip"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 39,
+    "name": "Spiced Applesauce Bread",
+    "entities": {
+      "ingredients": [
+        "applesauce",
+        "white sugar",
+        "vegetable oil",
+        "eggs",
+        "milk",
+        "all-purpose flour",
+        "baking soda",
+        "baking powder",
+        "ground cinnamon",
+        "ground nutmeg",
+        "ground allspice",
+        "salt",
+        "chopped pecans"
+      ],
+      "techniques": [
+        "grease",
+        "combine",
+        "beat",
+        "sift",
+        "stir",
+        "fold",
+        "pour",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 40,
+    "name": "Baked Apple Roses",
+    "entities": {
+      "ingredients": [
+        "apple",
+        "sugar",
+        "cinnamon",
+        "puff pastry",
+        "butter",
+        "egg",
+        "water",
+        "confectioners' sugar"
+      ],
+      "techniques": [
+        "bake",
+        "microwave"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 41,
+    "name": "Gramma's Apple Bread Pudding",
+    "entities": {
+      "ingredients": [
+        "bread",
+        "apples",
+        "raisins",
+        "milk",
+        "brown sugar",
+        "margarine",
+        "eggs",
+        "ground cinnamon",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "bake",
+        "combine",
+        "whisk"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 42,
+    "name": "Dutch Apple Pie with Oatmeal Streusel",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "white sugar",
+        "all-purpose flour",
+        "ground cinnamon",
+        "ground nutmeg",
+        "ground allspice",
+        "frozen pie crust",
+        "butter",
+        "aluminum foil"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [
+        "Dutch"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 43,
+    "name": "Baked Apples",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "brown sugar",
+        "butter",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 44,
+    "name": "Mincemeat",
+    "entities": {
+      "ingredients": [
+        "ground cinnamon",
+        "ground cloves",
+        "ground ginger",
+        "ground nutmeg",
+        "ground allspice",
+        "apple",
+        "sultanas",
+        "sugar",
+        "currants",
+        "raisins",
+        "butter"
+      ],
+      "techniques": [
+        "combine",
+        "immerse"
+      ],
+      "cuisines": [
+        "European",
+        "English"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 45,
+    "name": "Instant Pot Meatloaf",
+    "entities": {
+      "ingredients": [
+        "ground beef",
+        "dry bread crumbs",
+        "onion",
+        "apple",
+        "egg",
+        "garlic powder",
+        "salt",
+        "ground black pepper"
+      ],
+      "techniques": [
+        "mix",
+        "shape",
+        "steam"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 46,
+    "name": "Old Fashioned Apple Pie",
+    "entities": {
+      "ingredients": [
+        "pie crust",
+        "apple",
+        "sugar",
+        "flour",
+        "cinnamon",
+        "salt",
+        "nutmeg",
+        "butter"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [
+        "American"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 47,
+    "name": "Quick Puff Pastry Apple Strudel",
+    "entities": {
+      "ingredients": [
+        "apples",
+        "white sugar",
+        "raisins",
+        "walnuts",
+        "ground cinnamon",
+        "all-purpose flour",
+        "frozen puff pastry",
+        "egg"
+      ],
+      "techniques": [
+        "bake",
+        "combine",
+        "roll",
+        "fold",
+        "brush"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 48,
+    "name": "Fried Apple Pies",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "salt",
+        "shortening",
+        "cold water"
+      ],
+      "techniques": [
+        "sift",
+        "cut in",
+        "toss",
+        "wrap",
+        "refrigerate"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 49,
+    "name": "Skillet Apples with Cinnamon",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "apples",
+        "brown sugar",
+        "cinnamon",
+        "nutmeg"
+      ],
+      "techniques": [
+        "melt",
+        "saut\u00e9"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 50,
+    "name": "Grandma's Iron Skillet Apple Pie",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "brown sugar",
+        "granny smith apples",
+        "refrigerated pie crust",
+        "white sugar",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [
+        "American"
+      ],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 51,
+    "name": "Apple Chips",
+    "entities": {
+      "ingredients": [
+        "golden delicious apple",
+        "white sugar",
+        "ground cinnamon"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "healthy"
+      ]
+    }
+  },
+  {
+    "recipe_id": 52,
+    "name": "Apple Jelly",
+    "entities": {
+      "ingredients": [
+        "apple",
+        "water",
+        "white sugar",
+        "butter",
+        "powdered fruit pectin"
+      ],
+      "techniques": [
+        "boil",
+        "simmer",
+        "crush",
+        "strain"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 53,
+    "name": "Easy Apple Coleslaw",
+    "entities": {
+      "ingredients": [
+        "cabbage",
+        "red apple",
+        "granny smith apple",
+        "carrot",
+        "red bell pepper",
+        "green onion",
+        "mayonnaise",
+        "brown sugar",
+        "lemon juice"
+      ],
+      "techniques": [
+        "combine",
+        "mix"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 54,
+    "name": "Easy Apple Strudel",
+    "entities": {
+      "ingredients": [
+        "granny smith apple",
+        "brown sugar",
+        "golden raisins",
+        "frozen puff pastry",
+        "egg",
+        "milk"
+      ],
+      "techniques": [
+        "preheat",
+        "stir",
+        "roll",
+        "fold"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 55,
+    "name": "Pork Tenderloin with Apples and Onions",
+    "entities": {
+      "ingredients": [
+        "pork tenderloin",
+        "vegetable oil",
+        "sea salt",
+        "granny smith apples",
+        "sweet onions",
+        "thyme",
+        "ground black pepper",
+        "dijon mustard",
+        "chicken stock",
+        "butter"
+      ],
+      "techniques": [
+        "preheat",
+        "trim",
+        "pat dry",
+        "rub",
+        "heat",
+        "cook",
+        "transfer"
+      ],
+      "cuisines": [
+        "American"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 56,
+    "name": "Oliebollen (Dutch Doughnuts)",
+    "entities": {
+      "ingredients": [
+        "compressed fresh yeast",
+        "milk",
+        "all-purpose flour",
+        "salt",
+        "egg",
+        "dried currants",
+        "raisins",
+        "granny smith apple",
+        "vegetable oil",
+        "confectioners' sugar"
+      ],
+      "techniques": [
+        "stir",
+        "sift",
+        "deep-fry",
+        "rise"
+      ],
+      "cuisines": [
+        "Dutch"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 57,
+    "name": "Classic Cherries Jubilee",
+    "entities": {
+      "ingredients": [
+        "white sugar",
+        "cornstarch",
+        "cold water",
+        "orange juice",
+        "cherries",
+        "orange zest",
+        "vanilla bean ice cream",
+        "cherry extract",
+        "brandy"
+      ],
+      "techniques": [
+        "whisk",
+        "boil",
+        "simmer",
+        "ignite"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 58,
+    "name": "Fresh Cherry Cobbler",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "all-purpose flour",
+        "white sugar",
+        "baking powder",
+        "milk",
+        "pitted sour cherries"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 59,
+    "name": "Cherry Pie Filling",
+    "entities": {
+      "ingredients": [
+        "cherries",
+        "sugar",
+        "cornstarch"
+      ],
+      "techniques": [
+        "simmer",
+        "whisk"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 60,
+    "name": "Best Boiled Fruitcake",
+    "entities": {
+      "ingredients": [
+        "white sugar",
+        "candied mixed fruit",
+        "milk",
+        "butter",
+        "glace cherries",
+        "candied mixed citrus peel",
+        "chopped walnuts",
+        "ground allspice",
+        "baking soda",
+        "self-rising flour",
+        "eggs"
+      ],
+      "techniques": [
+        "boil",
+        "simmer",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 61,
+    "name": "Old Fashioned Cocktail",
+    "entities": {
+      "ingredients": [
+        "sugar cube",
+        "water",
+        "bitters",
+        "whiskey",
+        "lemon twist",
+        "ice cubes",
+        "orange slice",
+        "maraschino cherry"
+      ],
+      "techniques": [
+        "muddle",
+        "pour",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 62,
+    "name": "Pineapple Upside-Down Bundt Cake",
+    "entities": {
+      "ingredients": [
+        "cooking spray",
+        "butter",
+        "brown sugar",
+        "pineapple rings",
+        "maraschino cherries",
+        "yellow cake mix",
+        "vanilla pudding mix",
+        "whole milk",
+        "vegetable oil",
+        "eggs"
+      ],
+      "techniques": [
+        "grease",
+        "pour",
+        "alternate",
+        "combine"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 63,
+    "name": "Grandma's Skillet Pineapple Upside-Down Cake",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "brown sugar",
+        "pineapple",
+        "cherries",
+        "all-purpose flour",
+        "baking powder",
+        "salt",
+        "white sugar",
+        "eggs",
+        "milk",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "melt",
+        "sift",
+        "cream",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 64,
+    "name": "Chocolate-Covered Cherries",
+    "entities": {
+      "ingredients": [
+        "maraschino cherries",
+        "butter",
+        "corn syrup",
+        "confectioners' sugar",
+        "chocolate confectioners' coating"
+      ],
+      "techniques": [
+        "drain",
+        "mix",
+        "knead",
+        "wrap",
+        "chill",
+        "melt",
+        "dip"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 65,
+    "name": "Thirty Day Friendship Cake",
+    "entities": {
+      "ingredients": [
+        "friendship fruit starter",
+        "sliced peaches",
+        "white sugar",
+        "pineapple chunks",
+        "maraschino cherries",
+        "yellow cake mix",
+        "instant vanilla pudding mix",
+        "vegetable oil",
+        "eggs",
+        "golden raisins",
+        "chopped walnuts",
+        "flaked coconut"
+      ],
+      "techniques": [
+        "combine",
+        "stir",
+        "let sit"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 66,
+    "name": "Old Time Mincemeat Pie",
+    "entities": {
+      "ingredients": [
+        "round steak",
+        "apple cider",
+        "granny smith apples",
+        "white sugar",
+        "dried currants",
+        "raisins",
+        "candied mixed fruit peel",
+        "butter",
+        "sour cherry preserves",
+        "ground ginger",
+        "ground cloves",
+        "ground nutmeg",
+        "ground cinnamon",
+        "salt",
+        "pitted sour cherries",
+        "heavy cream"
+      ],
+      "techniques": [
+        "combine",
+        "boil",
+        "simmer",
+        "cook",
+        "chop",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 67,
+    "name": "Baked Ham with Sweet Glaze",
+    "entities": {
+      "ingredients": [
+        "ham",
+        "brown sugar",
+        "flour",
+        "mustard powder",
+        "honey",
+        "lemon juice",
+        "pineapple chunks",
+        "maraschino cherries",
+        "toothpicks"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [
+        "American"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 68,
+    "name": "Fresh Cherry Muffins",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "white sugar",
+        "baking powder",
+        "salt",
+        "vegetable oil",
+        "milk",
+        "egg",
+        "almond extract",
+        "sweet cherries"
+      ],
+      "techniques": [
+        "mix",
+        "whisk",
+        "fold",
+        "spoon"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 69,
+    "name": "Easy Fruit Cobbler",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "baking powder",
+        "white sugar",
+        "milk",
+        "butter",
+        "sliced fresh peaches"
+      ],
+      "techniques": [
+        "melt",
+        "blend",
+        "pour",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 70,
+    "name": "Pineapple Glaze for Ham",
+    "entities": {
+      "ingredients": [
+        "pineapple",
+        "maraschino cherries",
+        "brown sugar",
+        "pineapple juice"
+      ],
+      "techniques": [
+        "microwave"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 71,
+    "name": "Door County Cherry Bounce",
+    "entities": {
+      "ingredients": [
+        "tart cherries",
+        "white sugar",
+        "vodka"
+      ],
+      "techniques": [
+        "shake",
+        "store"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 72,
+    "name": "English Trifle",
+    "entities": {
+      "ingredients": [
+        "white cake",
+        "strawberries",
+        "sugar",
+        "blueberries",
+        "bananas",
+        "orange juice",
+        "vanilla pudding mix",
+        "milk",
+        "heavy whipping cream",
+        "blanched slivered almonds",
+        "maraschino cherries"
+      ],
+      "techniques": [
+        "slice",
+        "toss",
+        "combine",
+        "cut",
+        "layer"
+      ],
+      "cuisines": [
+        "English"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 73,
+    "name": "Simple Summer Smoothie",
+    "entities": {
+      "ingredients": [
+        "banana",
+        "frozen strawberries",
+        "frozen blueberries",
+        "frozen cherries",
+        "ice cubes",
+        "orange juice",
+        "vanilla yogurt",
+        "honey"
+      ],
+      "techniques": [
+        "blend",
+        "puree"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 74,
+    "name": "The Best Cherry Pie",
+    "entities": {
+      "ingredients": [
+        "pie crust",
+        "cherries",
+        "white sugar",
+        "cornstarch",
+        "almond extract",
+        "butter"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 75,
+    "name": "Homemade Old Fashioned Mix",
+    "entities": {
+      "ingredients": [
+        "water",
+        "white sugar",
+        "clementine oranges",
+        "maraschino cherries",
+        "cinnamon stick",
+        "bitters"
+      ],
+      "techniques": [
+        "boil",
+        "steep"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 76,
+    "name": "Fresh Cherry Crisp",
+    "entities": {
+      "ingredients": [
+        "sour cherries",
+        "white sugar",
+        "all-purpose flour",
+        "old-fashioned oats",
+        "brown sugar",
+        "butter",
+        "shortening"
+      ],
+      "techniques": [
+        "combine",
+        "pour",
+        "cut in",
+        "sprinkle",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 77,
+    "name": "Monte Carlo Cocktail",
+    "entities": {
+      "ingredients": [
+        "ice",
+        "rye whiskey",
+        "benedictine liqueur",
+        "aromatic bitters",
+        "maraschino cherry"
+      ],
+      "techniques": [
+        "shake",
+        "strain"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 78,
+    "name": "Cherry Dump Cake",
+    "entities": {
+      "ingredients": [
+        "cherry pie filling",
+        "white cake mix",
+        "butter",
+        "pecans"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 79,
+    "name": "Chocolate Covered Cherry Cookies",
+    "entities": {
+      "ingredients": [
+        "white sugar",
+        "butter",
+        "egg",
+        "vanilla extract",
+        "all-purpose flour",
+        "unsweetened cocoa powder",
+        "salt",
+        "baking soda",
+        "baking powder",
+        "maraschino cherries",
+        "sweetened condensed milk",
+        "semisweet chocolate chips"
+      ],
+      "techniques": [
+        "beat",
+        "stir",
+        "roll",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 80,
+    "name": "Baked Fresh Cherry Pie",
+    "entities": {
+      "ingredients": [
+        "pastry",
+        "tapioca",
+        "salt",
+        "sugar",
+        "cherries",
+        "almond extract",
+        "vanilla extract",
+        "butter"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 81,
+    "name": "Dried Cherry Cake",
+    "entities": {
+      "ingredients": [
+        "dried cherries",
+        "hot water",
+        "almond extract",
+        "all-purpose flour",
+        "baking powder",
+        "salt",
+        "white sugar",
+        "vanilla yogurt",
+        "vegetable oil",
+        "egg",
+        "egg white",
+        "pecans"
+      ],
+      "techniques": [
+        "combine",
+        "drain",
+        "pat dry",
+        "stir",
+        "fold",
+        "pour",
+        "sprinkle"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 82,
+    "name": "Chef John's Classic Rice Pudding",
+    "entities": {
+      "ingredients": [
+        "long-grain white rice",
+        "kosher salt",
+        "water",
+        "white sugar",
+        "milk",
+        "vanilla extract",
+        "ground cinnamon",
+        "egg yolk",
+        "cold butter",
+        "dried cherries"
+      ],
+      "techniques": [
+        "boil",
+        "cook",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 83,
+    "name": "BC Cherry Jam",
+    "entities": {
+      "ingredients": [
+        "cherries",
+        "apple juice",
+        "lemon juice",
+        "pectin",
+        "sugar"
+      ],
+      "techniques": [
+        "boil",
+        "sterilize"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 84,
+    "name": "Cherry Chicken Salad",
+    "entities": {
+      "ingredients": [
+        "chicken breast",
+        "dried cherries",
+        "celery",
+        "pecans",
+        "mayonnaise",
+        "buttermilk",
+        "salt",
+        "black pepper",
+        "apples"
+      ],
+      "techniques": [
+        "combine",
+        "toss",
+        "refrigerate"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 85,
+    "name": "Clafoutis aux Cerises (Classic Clafouti)",
+    "entities": {
+      "ingredients": [
+        "milk",
+        "vanilla bean",
+        "unsalted butter",
+        "cherries",
+        "all-purpose flour",
+        "salt",
+        "white sugar",
+        "eggs",
+        "heavy cream"
+      ],
+      "techniques": [
+        "steep",
+        "bake"
+      ],
+      "cuisines": [
+        "French"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 86,
+    "name": "Sweet Polish Cherry Cake",
+    "entities": {
+      "ingredients": [
+        "white sugar",
+        "all-purpose flour",
+        "baking powder",
+        "baking soda",
+        "butter",
+        "pitted sweet cherries",
+        "olive oil",
+        "eggs",
+        "plain yogurt"
+      ],
+      "techniques": [
+        "whisk",
+        "melt",
+        "cook",
+        "stir"
+      ],
+      "cuisines": [
+        "Polish"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 87,
+    "name": "Cherry Winks",
+    "entities": {
+      "ingredients": [
+        "shortening",
+        "white sugar",
+        "eggs",
+        "milk",
+        "vanilla extract",
+        "all-purpose flour",
+        "baking powder",
+        "baking soda",
+        "salt",
+        "chopped pecans",
+        "dates",
+        "maraschino cherries",
+        "cornflakes cereal"
+      ],
+      "techniques": [
+        "cream",
+        "blend",
+        "sift",
+        "mix",
+        "stir",
+        "shape"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 88,
+    "name": "Cherry Ham Glaze",
+    "entities": {
+      "ingredients": [
+        "water",
+        "white vinegar",
+        "light corn syrup",
+        "cherry preserves",
+        "ground cinnamon",
+        "ground cloves",
+        "ground nutmeg"
+      ],
+      "techniques": [
+        "stir",
+        "simmer",
+        "brush"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 89,
+    "name": "No Bake Fruitcake",
+    "entities": {
+      "ingredients": [
+        "candied cherries",
+        "chopped pecans",
+        "sweetened condensed milk",
+        "coconut milk",
+        "flaked coconut",
+        "raisins",
+        "vanilla extract",
+        "vanilla wafers"
+      ],
+      "techniques": [
+        "mix",
+        "refrigerate"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 90,
+    "name": "Vanilla Cherry Ice Cream",
+    "entities": {
+      "ingredients": [
+        "heavy cream",
+        "milk",
+        "white sugar",
+        "vanilla extract",
+        "almond extract",
+        "fresh cherries"
+      ],
+      "techniques": [
+        "combine",
+        "stir",
+        "churn",
+        "freeze"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 91,
+    "name": "Dump Cake V",
+    "entities": {
+      "ingredients": [
+        "cherry pie filling",
+        "crushed pineapple",
+        "yellow cake mix",
+        "margarine",
+        "flaked coconut",
+        "chopped walnuts"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 92,
+    "name": "Ice Box Fruitcake",
+    "entities": {
+      "ingredients": [
+        "pecans",
+        "walnuts",
+        "raisins",
+        "maraschino cherries",
+        "sweetened condensed milk",
+        "vanilla wafers"
+      ],
+      "techniques": [
+        "stir",
+        "wrap",
+        "refrigerate"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 93,
+    "name": "Crushed Pineapple Fruitcake",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "sugar",
+        "eggs",
+        "all-purpose flour",
+        "baking powder",
+        "salt",
+        "almond extract",
+        "golden raisins",
+        "red candied cherries",
+        "candied mixed fruit peel",
+        "crushed pineapple"
+      ],
+      "techniques": [
+        "cream",
+        "beat",
+        "stir",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 94,
+    "name": "Cherry Pound Cake",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "baking powder",
+        "salt",
+        "butter",
+        "cream cheese",
+        "white sugar",
+        "eggs",
+        "vanilla extract",
+        "almond extract",
+        "maraschino cherries"
+      ],
+      "techniques": [
+        "mix",
+        "cream",
+        "beat",
+        "stir",
+        "dredge"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 95,
+    "name": "Almond Tortoni",
+    "entities": {
+      "ingredients": [
+        "egg white",
+        "confectioners' sugar",
+        "heavy cream",
+        "sherry",
+        "almond extract",
+        "almond macaroon crumbs",
+        "ground almonds",
+        "maraschino cherries",
+        "slivered almonds"
+      ],
+      "techniques": [
+        "beat",
+        "fold",
+        "whip",
+        "spoon"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert",
+        "nut-free"
+      ]
+    }
+  },
+  {
+    "recipe_id": 96,
+    "name": "Ground Cherry Pie II",
+    "entities": {
+      "ingredients": [
+        "ground cherries",
+        "brown sugar",
+        "all-purpose flour",
+        "water",
+        "pie shell",
+        "white sugar",
+        "butter"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 97,
+    "name": "Paleo Almond Date Cookies",
+    "entities": {
+      "ingredients": [
+        "blanched almond flour",
+        "dates",
+        "dried cherries",
+        "walnuts",
+        "chia seeds",
+        "baking soda",
+        "sea salt",
+        "coconut oil",
+        "egg",
+        "maple syrup",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "bake",
+        "combine",
+        "whisk"
+      ],
+      "cuisines": [
+        "Paleo"
+      ],
+      "dietary_tags": [
+        "gluten-free",
+        "nut-free"
+      ]
+    }
+  },
+  {
+    "recipe_id": 98,
+    "name": "Cherry Cream Cheese Cake",
+    "entities": {
+      "ingredients": [
+        "cream cheese",
+        "butter",
+        "white sugar",
+        "vanilla extract",
+        "eggs",
+        "all-purpose flour",
+        "baking powder",
+        "salt",
+        "candied cherries",
+        "chopped pecans"
+      ],
+      "techniques": [
+        "cream",
+        "beat",
+        "sift",
+        "fold",
+        "dredge"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 99,
+    "name": "Maraschino Cherry Nut Cake",
+    "entities": {
+      "ingredients": [
+        "maraschino cherries",
+        "cake flour",
+        "baking powder",
+        "salt",
+        "shortening",
+        "white sugar",
+        "egg whites",
+        "milk",
+        "chopped pecans",
+        "butter",
+        "confectioners' sugar",
+        "red food coloring",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "preheat",
+        "grease",
+        "sift",
+        "beat"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 100,
+    "name": "Bing Cherry Congealed Salad",
+    "entities": {
+      "ingredients": [
+        "bing cherries",
+        "crushed pineapple",
+        "cherry jell-o",
+        "cream cheese",
+        "cola-flavored carbonated beverage",
+        "chopped pecans"
+      ],
+      "techniques": [
+        "boil",
+        "whisk",
+        "blend",
+        "fold",
+        "chill"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 101,
+    "name": "Cherry Cheese Pie I",
+    "entities": {
+      "ingredients": [
+        "graham cracker crust",
+        "cream cheese",
+        "white sugar",
+        "whipped topping",
+        "cherry pie filling"
+      ],
+      "techniques": [
+        "beat",
+        "fold",
+        "spread",
+        "chill"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "no-bake"
+      ]
+    }
+  },
+  {
+    "recipe_id": 102,
+    "name": "Cherry Pie with Almond Crumb Topping",
+    "entities": {
+      "ingredients": [
+        "pie crust",
+        "slivered almonds",
+        "light brown sugar",
+        "rolled oats",
+        "all-purpose flour",
+        "salt",
+        "unsalted butter",
+        "cherries",
+        "lemon",
+        "white sugar",
+        "cornstarch"
+      ],
+      "techniques": [
+        "preheat",
+        "roll out",
+        "combine",
+        "work in",
+        "chill"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 103,
+    "name": "Cherry Cheesecake Brownies",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "white sugar",
+        "cocoa powder",
+        "eggs",
+        "vanilla extract",
+        "gluten-free all purpose baking flour",
+        "gluten-free baking powder",
+        "salt"
+      ],
+      "techniques": [
+        "melt",
+        "blend",
+        "combine",
+        "mix",
+        "pour"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "gluten-free"
+      ]
+    }
+  },
+  {
+    "recipe_id": 104,
+    "name": "Fruity Sweet and Sour Sauce",
+    "entities": {
+      "ingredients": [
+        "white sugar",
+        "white vinegar",
+        "maraschino cherry juice",
+        "pineapple juice",
+        "cornstarch",
+        "cold water"
+      ],
+      "techniques": [
+        "mix",
+        "simmer"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 105,
+    "name": "Marshmallow Log",
+    "entities": {
+      "ingredients": [
+        "flaked coconut",
+        "miniature colored marshmallows",
+        "crushed graham crackers",
+        "sweetened condensed milk",
+        "chopped walnuts",
+        "candied cherries"
+      ],
+      "techniques": [
+        "stir",
+        "shape",
+        "roll",
+        "refrigerate"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 106,
+    "name": "Preserved Cherries",
+    "entities": {
+      "ingredients": [
+        "cherries",
+        "water",
+        "white sugar"
+      ],
+      "techniques": [
+        "sterilize",
+        "boil"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 107,
+    "name": "Cherry Chicken",
+    "entities": {
+      "ingredients": [
+        "vegetable oil",
+        "chicken",
+        "salt",
+        "pepper",
+        "flour",
+        "cherries",
+        "sugar",
+        "cornstarch",
+        "orange",
+        "almonds"
+      ],
+      "techniques": [
+        "heat",
+        "season",
+        "coat",
+        "fry",
+        "reduce",
+        "cover",
+        "cook",
+        "remove",
+        "pour",
+        "stir"
+      ],
+      "cuisines": [
+        "Asian"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 108,
+    "name": "Hawaiian Millionaire Pie",
+    "entities": {
+      "ingredients": [
+        "pie crust",
+        "crushed pineapple",
+        "lemon juice",
+        "whipped topping",
+        "maraschino cherries",
+        "sweetened condensed milk",
+        "walnuts"
+      ],
+      "techniques": [
+        "fold",
+        "chill"
+      ],
+      "cuisines": [
+        "Hawaiian"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 109,
+    "name": "Sour Cherry Pudding Cake",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "white sugar",
+        "milk",
+        "vegetable oil",
+        "baking powder",
+        "pitted tart red cherries",
+        "almond extract"
+      ],
+      "techniques": [
+        "bake",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 110,
+    "name": "Black Forest Cheesecakes",
+    "entities": {
+      "ingredients": [
+        "chocolate sandwich cookies",
+        "cream cheese",
+        "white sugar",
+        "baking cocoa",
+        "vanilla extract",
+        "eggs",
+        "cherry pie filling",
+        "whipped topping"
+      ],
+      "techniques": [
+        "bake",
+        "mix",
+        "crush"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 111,
+    "name": "Fresh Fig Cake",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "white sugar",
+        "egg",
+        "all-purpose flour",
+        "salt",
+        "baking powder",
+        "fat-free evaporated milk",
+        "vanilla extract",
+        "almond extract",
+        "fresh figs",
+        "brown sugar",
+        "water",
+        "lemon juice"
+      ],
+      "techniques": [
+        "sift",
+        "cream",
+        "fold",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 112,
+    "name": "Fig Preserves",
+    "entities": {
+      "ingredients": [
+        "figs",
+        "baking soda",
+        "boiling water",
+        "white sugar",
+        "water",
+        "lemon"
+      ],
+      "techniques": [
+        "soak",
+        "boil",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 113,
+    "name": "Elegant Fig Appetizers with Goat Cheese and Almonds",
+    "entities": {
+      "ingredients": [
+        "figs",
+        "goat cheese",
+        "almonds",
+        "honey",
+        "balsamic vinegar"
+      ],
+      "techniques": [
+        "broil"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 114,
+    "name": "Fig and Arugula Salad",
+    "entities": {
+      "ingredients": [
+        "arugula",
+        "figs",
+        "parmesan cheese",
+        "pine nuts",
+        "honey",
+        "balsamic vinegar"
+      ],
+      "techniques": [
+        "toss"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 115,
+    "name": "Fig Smoothie",
+    "entities": {
+      "ingredients": [
+        "banana",
+        "fig",
+        "milk",
+        "orange juice"
+      ],
+      "techniques": [
+        "blend"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 116,
+    "name": "Strawberry Fig Preserve",
+    "entities": {
+      "ingredients": [
+        "figs",
+        "white sugar",
+        "strawberry flavored gelatin"
+      ],
+      "techniques": [
+        "boil",
+        "sterilize"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 117,
+    "name": "Fig and Onion Spread",
+    "entities": {
+      "ingredients": [
+        "olive oil",
+        "red onion",
+        "black mission figs",
+        "aged balsamic vinegar",
+        "white sugar"
+      ],
+      "techniques": [
+        "heat",
+        "stir",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 118,
+    "name": "Figs and Toasted Almonds Brie",
+    "entities": {
+      "ingredients": [
+        "brown sugar",
+        "water",
+        "figs",
+        "brie cheese",
+        "toasted almonds",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "heat",
+        "cook",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 119,
+    "name": "Fresh Fig Oatmeal Muffins",
+    "entities": {
+      "ingredients": [
+        "fresh figs",
+        "eggs",
+        "applesauce",
+        "white sugar",
+        "brown sugar",
+        "all-purpose flour",
+        "flax seed meal",
+        "ground cinnamon",
+        "pumpkin pie spice",
+        "baking soda",
+        "baking powder",
+        "old-fashioned oats"
+      ],
+      "techniques": [
+        "blend",
+        "mix",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 120,
+    "name": "Fresh Figs and Chicken Thighs in Shallot-Balsamic Reduction",
+    "entities": {
+      "ingredients": [
+        "chicken thighs",
+        "salt",
+        "black pepper",
+        "olive oil",
+        "figs",
+        "chicken broth",
+        "balsamic vinegar",
+        "shallot",
+        "rosemary"
+      ],
+      "techniques": [
+        "pat",
+        "season",
+        "heat",
+        "cook",
+        "add",
+        "boil",
+        "cover",
+        "simmer"
+      ],
+      "cuisines": [
+        "American"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 121,
+    "name": "Fig and Honey Jam with Walnuts",
+    "entities": {
+      "ingredients": [
+        "figs",
+        "honey",
+        "water",
+        "butter",
+        "lemon juice",
+        "ground cinnamon",
+        "vanilla extract",
+        "ground cloves",
+        "salt",
+        "ginger",
+        "walnuts"
+      ],
+      "techniques": [
+        "combine",
+        "boil",
+        "simmer",
+        "blend",
+        "stir",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 122,
+    "name": "Fresh Fig Freezer Jam",
+    "entities": {
+      "ingredients": [
+        "white sugar",
+        "figs",
+        "lemon juice",
+        "liquid pectin"
+      ],
+      "techniques": [
+        "mix",
+        "stir",
+        "pour"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 123,
+    "name": "Fig-Ricotta Cake",
+    "entities": {
+      "ingredients": [
+        "nonstick cooking spray",
+        "all-purpose flour",
+        "baking powder",
+        "salt",
+        "whole-milk ricotta cheese",
+        "white sugar",
+        "unsalted butter",
+        "eggs",
+        "almond extract",
+        "fresh figs"
+      ],
+      "techniques": [
+        "whisk",
+        "beat",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 124,
+    "name": "August Fig Cookies",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "white sugar",
+        "brown sugar",
+        "egg",
+        "vanilla extract",
+        "all-purpose flour",
+        "baking powder",
+        "ground cinnamon",
+        "salt",
+        "fresh figs",
+        "walnuts"
+      ],
+      "techniques": [
+        "mix",
+        "combine",
+        "fold",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 125,
+    "name": "Fig and Prosciutto Appetizer Bites",
+    "entities": {
+      "ingredients": [
+        "goat cheese",
+        "prosciutto",
+        "figs",
+        "basil",
+        "black pepper"
+      ],
+      "techniques": [
+        "flatten",
+        "layer"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 126,
+    "name": "Fig Cake I",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "ground cinnamon",
+        "ground cloves",
+        "ground nutmeg",
+        "baking soda",
+        "baking powder",
+        "salt",
+        "white sugar",
+        "butter",
+        "eggs",
+        "buttermilk",
+        "chopped fresh figs",
+        "chopped pecans",
+        "evaporated milk"
+      ],
+      "techniques": [
+        "preheat",
+        "mix",
+        "cream",
+        "stir",
+        "beat",
+        "fold",
+        "grease"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 127,
+    "name": "Blueberry-Fig Jam",
+    "entities": {
+      "ingredients": [
+        "blueberries",
+        "fresh figs",
+        "white sugar",
+        "water",
+        "lime juice",
+        "balsamic vinegar"
+      ],
+      "techniques": [
+        "mash",
+        "blend",
+        "boil",
+        "simmer"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 128,
+    "name": "Pear-Fig Salad",
+    "entities": {
+      "ingredients": [
+        "romaine lettuce",
+        "figs",
+        "pear",
+        "pecans",
+        "gruyere cheese",
+        "red onion",
+        "olive oil",
+        "balsamic vinegar",
+        "salt",
+        "black pepper"
+      ],
+      "techniques": [
+        "combine",
+        "drizzle",
+        "season",
+        "toss"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "salad"
+      ]
+    }
+  },
+  {
+    "recipe_id": 129,
+    "name": "Stuffed Leg of Lamb with Balsamic-Fig-Basil Sauce",
+    "entities": {
+      "ingredients": [
+        "prunes",
+        "currants",
+        "creme de cassis",
+        "rosemary",
+        "thyme",
+        "ground coriander",
+        "salt",
+        "black pepper",
+        "leg of lamb",
+        "almonds",
+        "mint",
+        "garlic",
+        "olive oil",
+        "balsamic vinegar",
+        "butter",
+        "honey",
+        "figs",
+        "basil"
+      ],
+      "techniques": [
+        "preheat",
+        "combine",
+        "trim",
+        "cut"
+      ],
+      "cuisines": [
+        "Mediterranean"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 130,
+    "name": "Bourbon Fig Compote",
+    "entities": {
+      "ingredients": [
+        "dried mission figs",
+        "white sugar",
+        "bourbon whiskey",
+        "balsamic vinegar",
+        "lemon juice",
+        "salt"
+      ],
+      "techniques": [
+        "combine",
+        "boil",
+        "simmer",
+        "cool"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 131,
+    "name": "Chicken Tenders with Balsamic-Fig Sauce",
+    "entities": {
+      "ingredients": [
+        "chicken tenders",
+        "salt",
+        "ground black pepper",
+        "all-purpose flour",
+        "olive oil",
+        "butter"
+      ],
+      "techniques": [
+        "season",
+        "coat",
+        "heat",
+        "cook",
+        "transfer"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 132,
+    "name": "Fabulous Fig Scones",
+    "entities": {
+      "ingredients": [
+        "whole wheat pastry flour",
+        "old-fashioned rolled oats",
+        "baking powder",
+        "salt",
+        "canola oil",
+        "egg",
+        "honey",
+        "white sugar",
+        "fresh figs"
+      ],
+      "techniques": [
+        "whisk",
+        "mix",
+        "fold",
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "recipe_id": 133,
+    "name": "Burrata Bruschetta with Figs",
+    "entities": {
+      "ingredients": [
+        "black mission figs",
+        "balsamic vinegar",
+        "extra virgin olive oil",
+        "burrata cheese",
+        "italian bread",
+        "sea salt",
+        "ground black pepper"
+      ],
+      "techniques": [
+        "grill",
+        "whisk"
+      ],
+      "cuisines": [
+        "Italian"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 134,
+    "name": "Fig Cake II",
+    "entities": {
+      "ingredients": [
+        "all-purpose flour",
+        "salt",
+        "ground cinnamon",
+        "ground nutmeg",
+        "ground allspice",
+        "vanilla extract",
+        "eggs",
+        "white sugar",
+        "vegetable oil",
+        "buttermilk",
+        "baking soda",
+        "hot water",
+        "canned figs",
+        "chopped pecans",
+        "light corn syrup",
+        "butter"
+      ],
+      "techniques": [
+        "sift",
+        "beat",
+        "combine",
+        "grease",
+        "flour"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 135,
+    "name": "Delish Black Mission Figs!",
+    "entities": {
+      "ingredients": [
+        "black mission figs",
+        "goat cheese",
+        "prosciutto",
+        "honey"
+      ],
+      "techniques": [
+        "broil"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 136,
+    "name": "Orange, Fig, and Gorgonzola Salad",
+    "entities": {
+      "ingredients": [
+        "romaine lettuce",
+        "orange",
+        "gorgonzola cheese",
+        "fig",
+        "vinaigrette dressing"
+      ],
+      "techniques": [
+        "combine",
+        "toss"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 137,
+    "name": "Black Mission Fig Preserves",
+    "entities": {
+      "ingredients": [
+        "black mission figs",
+        "white sugar",
+        "water",
+        "lime juice",
+        "ground cinnamon",
+        "ground ginger",
+        "ground white pepper"
+      ],
+      "techniques": [
+        "boil",
+        "cook",
+        "sterilize"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 138,
+    "name": "Summer Sweet Smoothies",
+    "entities": {
+      "ingredients": [
+        "cranberry juice",
+        "strawberries",
+        "blueberries",
+        "watermelon",
+        "banana",
+        "figs"
+      ],
+      "techniques": [
+        "blend"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 139,
+    "name": "Zurie's Fresh Fig Compote Over Cream Cheese",
+    "entities": {
+      "ingredients": [
+        "brown sugar",
+        "water",
+        "salt",
+        "fresh figs",
+        "vanilla extract",
+        "cream cheese"
+      ],
+      "techniques": [
+        "cook",
+        "stir",
+        "cool"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 140,
+    "name": "Fig and Ricotta Crostini",
+    "entities": {
+      "ingredients": [
+        "french baguette",
+        "ricotta cheese",
+        "basil",
+        "black mission figs",
+        "aged balsamic vinegar"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 141,
+    "name": "Risotto with Fresh Figs and Prosciutto",
+    "entities": {
+      "ingredients": [
+        "vegetable broth",
+        "butter",
+        "olive oil",
+        "green onion",
+        "arborio rice",
+        "dry white wine",
+        "fresh figs",
+        "prosciutto",
+        "pecorino-romano cheese"
+      ],
+      "techniques": [
+        "heat",
+        "saut\u00e9",
+        "stir",
+        "pour",
+        "simmer"
+      ],
+      "cuisines": [
+        "Italian"
+      ],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 142,
+    "name": "Fig and Rosemary Cranberry Sauce",
+    "entities": {
+      "ingredients": [
+        "water",
+        "dark brown sugar",
+        "maple extract",
+        "fresh cranberries",
+        "dried mission figs",
+        "fresh rosemary"
+      ],
+      "techniques": [
+        "boil",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 143,
+    "name": "Mamma K's Fig Preserves with a Twist",
+    "entities": {
+      "ingredients": [
+        "fresh figs",
+        "white sugar",
+        "lemon",
+        "strawberry-flavored jell-o mix"
+      ],
+      "techniques": [
+        "mix",
+        "boil",
+        "cook",
+        "sterilize",
+        "pack"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 144,
+    "name": "Prosciutto-Wrapped Chicken with Figs and Goat Cheese",
+    "entities": {
+      "ingredients": [
+        "olive oil",
+        "shallots",
+        "garlic",
+        "thyme",
+        "salt",
+        "ground black pepper",
+        "goat cheese",
+        "mozzarella cheese",
+        "cream cheese",
+        "figs",
+        "basil",
+        "chicken breast",
+        "prosciutto"
+      ],
+      "techniques": [
+        "preheat",
+        "saut\u00e9",
+        "stir"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 145,
+    "name": "Fresh Fig and Prosciutto Pasta Sauce",
+    "entities": {
+      "ingredients": [
+        "butter",
+        "all-purpose flour",
+        "salt",
+        "milk",
+        "prosciutto",
+        "figs",
+        "lemon zest",
+        "lemon pepper seasoning"
+      ],
+      "techniques": [
+        "heat",
+        "stir",
+        "remove",
+        "bring to a boil",
+        "reduce",
+        "simmer",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 146,
+    "name": "Momma's Fresh Fig Preserves",
+    "entities": {
+      "ingredients": [
+        "fresh figs",
+        "white sugar",
+        "lemon juice",
+        "grated fresh ginger",
+        "ground cinnamon",
+        "vanilla extract",
+        "salt"
+      ],
+      "techniques": [
+        "simmer",
+        "cook"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 147,
+    "name": "Fig and Whiskey Cupcakes",
+    "entities": {
+      "ingredients": [
+        "figs",
+        "whiskey",
+        "all-purpose flour",
+        "baking powder",
+        "baking soda",
+        "salt",
+        "ground cinnamon",
+        "cream of tartar",
+        "ground cloves",
+        "white sugar",
+        "vegetable oil",
+        "brown sugar",
+        "egg",
+        "buttermilk",
+        "vanilla extract"
+      ],
+      "techniques": [
+        "soak",
+        "preheat",
+        "combine",
+        "blend",
+        "mix"
+      ],
+      "cuisines": [],
+      "dietary_tags": [
+        "dessert"
+      ]
+    }
+  },
+  {
+    "recipe_id": 148,
+    "name": "Figs with Caramelized Onions and Goat Cheese",
+    "entities": {
+      "ingredients": [
+        "canola oil",
+        "yellow onion",
+        "dried mission figs",
+        "goat cheese",
+        "crackers"
+      ],
+      "techniques": [
+        "saut\u00e9"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  },
+  {
+    "recipe_id": 149,
+    "name": "Arugula-Fig Salad with Creamy Gorgonzola",
+    "entities": {
+      "ingredients": [
+        "arugula",
+        "figs",
+        "gorgonzola cheese",
+        "pistachios",
+        "extra-virgin olive oil",
+        "lemon juice",
+        "orange blossom water",
+        "orange juice",
+        "orange zest",
+        "salt",
+        "pepper"
+      ],
+      "techniques": [
+        "combine",
+        "shake",
+        "arrange",
+        "garnish",
+        "season"
+      ],
+      "cuisines": [],
+      "dietary_tags": []
+    }
+  }
+]

@@ -1,0 +1,366 @@
+"""
+Phase 4 — Comparison & Final Visualisations
+============================================
+Loads logs.json, scores answers using LLM-as-judge, then produces:
+  Graph 5 — Latency bar chart (per method per query)
+  Graph 6 — Cost per query (USD estimate)
+  Graph 7 — Radar chart (5-dimension final comparison)
+
+Usage:
+    python phase4_comparison.py
+    python phase4_comparison.py --skip-scoring   (use raw logs without judge scores)
+"""
+
+import argparse
+import json
+import os
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import matplotlib.patches as mpatches
+from pathlib import Path
+from openai import OpenAI
+
+import sys
+sys.path.insert(0, str(Path(__file__).parent))
+from phase0_data_prep import BENCHMARK_QUERIES, GRAPHS_DIR, RESULTS_DIR, LOGS_FILE
+
+client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+
+# ── OpenAI pricing (update if rates change) ────────────────────────────────────
+# gpt-4o-mini as of 2024: $0.15/1M input tokens, $0.60/1M output tokens
+PRICE_INPUT_PER_TOKEN  = 0.15  / 1_000_000
+PRICE_OUTPUT_PER_TOKEN = 0.60  / 1_000_000
+# text-embedding-3-small: $0.02/1M tokens
+EMBED_PRICE_PER_TOKEN  = 0.02  / 1_000_000
+
+METHOD_LABELS = {
+    "vector_rag":    "Vector RAG",
+    "vectorless_rag": "Vectorless RAG",
+    "kg_rag":        "KG RAG",
+}
+METHOD_COLORS = {
+    "vector_rag":    "#2563EB",
+    "vectorless_rag": "#7C3AED",
+    "kg_rag":        "#DC2626",
+}
+
+# ── LLM-as-judge scoring ───────────────────────────────────────────────────────
+JUDGE_SYSTEM = """You are an objective evaluator of RAG system answers.
+Score the answer from 1 to 5 based on:
+- Relevance: Does it actually answer the question?
+- Specificity: Does it cite specific recipe names or details?
+- Completeness: Does it address all aspects of the question?
+
+Return ONLY a JSON object: {"score": <int 1-5>, "reason": "<one sentence>"}
+No markdown, no extra text."""
+
+
+def score_answer(query: str, answer: str, query_type: str) -> dict:
+    """Score one answer using GPT-4o-mini as judge. Returns {score, reason}."""
+    prompt = f"""Query type: {query_type}
+Question: {query}
+Answer: {answer}
+
+Score this answer 1-5."""
+    response = client.chat.completions.create(
+        model="gpt-4o-mini",
+        messages=[
+            {"role": "system", "content": JUDGE_SYSTEM},
+            {"role": "user",   "content": prompt},
+        ],
+        temperature=0,
+        max_tokens=100,
+    )
+    raw = response.choices[0].message.content.strip()
+    raw = raw.replace("```json", "").replace("```", "").strip()
+    try:
+        return json.loads(raw)
+    except Exception:
+        return {"score": 3, "reason": "Parse error"}
+
+
+def score_all_answers(runs: list[dict], queries: list[dict]) -> list[dict]:
+    """Add LLM judge scores to all run entries."""
+    query_map = {q["id"]: q for q in queries}
+    scored = []
+    for run in runs:
+        q    = query_map.get(run["query_id"], {})
+        result = score_answer(
+            query=q.get("query", run["query_id"]),
+            answer=run["answer"],
+            query_type=q.get("type", ""),
+        )
+        run = dict(run)
+        run["judge_score"]  = result.get("score", 3)
+        run["judge_reason"] = result.get("reason", "")
+        scored.append(run)
+        print(f"  [{run['method']}][{run['query_id']}] score={run['judge_score']} — {run['judge_reason'][:60]}")
+    return scored
+
+
+# ── Data loading & preparation ─────────────────────────────────────────────────
+def load_results() -> tuple[list[dict], list[dict]]:
+    data    = json.loads(LOGS_FILE.read_text())
+    runs    = data["runs"]
+    queries = data["benchmark_queries"]
+    return runs, queries
+
+
+def runs_to_df(runs: list[dict]) -> pd.DataFrame:
+    df = pd.DataFrame(runs)
+    df["method_label"] = df["method"].map(METHOD_LABELS)
+    df["cost_usd"] = (
+        df["prompt_tokens"]     * PRICE_INPUT_PER_TOKEN +
+        df["completion_tokens"] * PRICE_OUTPUT_PER_TOKEN
+    )
+    return df
+
+
+# ── Graph 5: Latency bar chart ─────────────────────────────────────────────────
+def generate_latency_graph(df: pd.DataFrame):
+    """Grouped bar chart: latency (s) per query per method."""
+    methods   = list(METHOD_LABELS.keys())
+    query_ids = [q["id"] for q in BENCHMARK_QUERIES]
+    x     = np.arange(len(query_ids))
+    n     = len(methods)
+    width = 0.22
+
+    fig, ax = plt.subplots(figsize=(11, 5))
+    for i, method in enumerate(methods):
+        offset  = (i - (n-1)/2) * width
+        latencies = []
+        for qid in query_ids:
+            subset = df[(df["method"] == method) & (df["query_id"] == qid)]
+            latencies.append(subset["latency_s"].mean() if len(subset) > 0 else 0)
+        bars = ax.bar(x + offset, latencies, width,
+                      label=METHOD_LABELS[method],
+                      color=METHOD_COLORS[method], alpha=0.85)
+        for bar, val in zip(bars, latencies):
+            if val > 0:
+                ax.text(bar.get_x() + bar.get_width()/2, val + 0.05,
+                        f"{val:.1f}s", ha="center", va="bottom", fontsize=8)
+
+    ax.set_title("Graph 5 — Latency per Query by Method", fontweight="bold")
+    ax.set_ylabel("Seconds")
+    ax.set_xticks(x)
+    ax.set_xticklabels(query_ids)
+    ax.legend()
+    ax.spines[["top", "right"]].set_visible(False)
+
+    for i, q in enumerate(BENCHMARK_QUERIES):
+        ax.text(i, -0.07, q["type"].replace("_", " "),
+                ha="center", va="top", fontsize=7.5, color="#6B7280",
+                transform=ax.get_xaxis_transform())
+
+    plt.tight_layout()
+    out = GRAPHS_DIR / "graph5_latency.png"
+    plt.savefig(out, dpi=150, bbox_inches="tight")
+    plt.close()
+    print(f"Saved → {out}")
+
+
+# ── Graph 6: Cost per query ────────────────────────────────────────────────────
+def generate_cost_graph(df: pd.DataFrame):
+    """Stacked bar: prompt cost + completion cost per query per method."""
+    methods   = list(METHOD_LABELS.keys())
+    query_ids = [q["id"] for q in BENCHMARK_QUERIES]
+    x     = np.arange(len(query_ids))
+    n     = len(methods)
+    width = 0.22
+
+    light_colors = {"vector_rag": "#93C5FD", "vectorless_rag": "#C4B5FD", "kg_rag": "#FCA5A5"}
+
+    fig, ax = plt.subplots(figsize=(11, 5))
+    for i, method in enumerate(methods):
+        offset = (i - (n-1)/2) * width
+        prompt_costs, comp_costs = [], []
+        for qid in query_ids:
+            subset = df[(df["method"] == method) & (df["query_id"] == qid)]
+            if len(subset) > 0:
+                row = subset.iloc[0]
+                prompt_costs.append(row["prompt_tokens"]     * PRICE_INPUT_PER_TOKEN * 1000)   # in millicents
+                comp_costs.append(  row["completion_tokens"] * PRICE_OUTPUT_PER_TOKEN * 1000)
+            else:
+                prompt_costs.append(0)
+                comp_costs.append(0)
+
+        ax.bar(x + offset, prompt_costs, width,
+               color=light_colors[method], label=f"{METHOD_LABELS[method]} — prompt")
+        ax.bar(x + offset, comp_costs, width, bottom=prompt_costs,
+               color=METHOD_COLORS[method], alpha=0.85,
+               label=f"{METHOD_LABELS[method]} — completion")
+
+        totals = [p + c for p, c in zip(prompt_costs, comp_costs)]
+        for j, (xval, total) in enumerate(zip(x, totals)):
+            if total > 0:
+                ax.text(xval + offset, total + 0.002, f"{total:.3f}",
+                        ha="center", va="bottom", fontsize=7)
+
+    ax.set_title("Graph 6 — Estimated Cost per Query (USD × 1000)", fontweight="bold")
+    ax.set_ylabel("Cost (milli-USD)")
+    ax.set_xticks(x)
+    ax.set_xticklabels(query_ids)
+    ax.legend(fontsize=7.5, ncol=3)
+    ax.spines[["top", "right"]].set_visible(False)
+
+    for i, q in enumerate(BENCHMARK_QUERIES):
+        ax.text(i, -0.06, q["type"].replace("_", " "),
+                ha="center", va="top", fontsize=7.5, color="#6B7280",
+                transform=ax.get_xaxis_transform())
+
+    plt.tight_layout()
+    out = GRAPHS_DIR / "graph6_cost.png"
+    plt.savefig(out, dpi=150, bbox_inches="tight")
+    plt.close()
+    print(f"Saved → {out}")
+
+
+# ── Graph 7: Radar chart ───────────────────────────────────────────────────────
+RADAR_DIMENSIONS = [
+    "Answer accuracy",
+    "Query latency",       # inverted: lower is better → we invert score
+    "Cost efficiency",     # inverted: lower cost = higher score
+    "Setup simplicity",    # manual score: how easy to set up
+    "Query flexibility",   # manual score: how well it handles all query types
+]
+
+# Setup simplicity and query flexibility are manually assigned
+# based on architectural complexity (not from logs)
+MANUAL_SCORES = {
+    #                    setup   flexibility
+    "vector_rag":        [4,     3],
+    "vectorless_rag":    [5,     3],
+    "kg_rag":            [2,     5],
+}
+
+
+def compute_radar_scores(df: pd.DataFrame) -> dict[str, list[float]]:
+    """
+    Compute 5-dimension scores (each 1-5) for the radar chart.
+    Dimensions: accuracy, latency (inv), cost (inv), setup, flexibility
+    """
+    methods = list(METHOD_LABELS.keys())
+    scores  = {}
+
+    for method in methods:
+        subset = df[df["method"] == method]
+        if len(subset) == 0:
+            scores[method] = [3, 3, 3] + MANUAL_SCORES[method]
+            continue
+
+        # 1. Accuracy: mean judge score (1-5)
+        if "judge_score" in subset.columns:
+            accuracy = subset["judge_score"].mean()
+        else:
+            accuracy = 3.0  # fallback if scoring was skipped
+
+        # 2. Latency (inverted, scaled to 1-5)
+        avg_latency = subset["latency_s"].mean()
+        # Normalise: assume 0-30s range → invert so faster = higher score
+        latency_score = max(1, min(5, 5 - (avg_latency / 8)))
+
+        # 3. Cost efficiency (inverted, scaled to 1-5)
+        avg_cost = subset["cost_usd"].mean()
+        # Normalise: assume 0-0.01 USD range per query
+        cost_score = max(1, min(5, 5 - (avg_cost / 0.002)))
+
+        manual = MANUAL_SCORES.get(method, [3, 3])
+        scores[method] = [accuracy, latency_score, cost_score] + manual
+
+    return scores
+
+
+def generate_radar_chart(scores: dict[str, list[float]]):
+    """Radar chart comparing all 3 methods across 5 dimensions."""
+    dims  = RADAR_DIMENSIONS
+    N     = len(dims)
+    angles = np.linspace(0, 2 * np.pi, N, endpoint=False).tolist()
+    angles += angles[:1]  # close the polygon
+
+    fig, ax = plt.subplots(figsize=(8, 8), subplot_kw={"polar": True})
+
+    for method, method_scores in scores.items():
+        values = method_scores + method_scores[:1]
+        ax.plot(angles, values, linewidth=2, color=METHOD_COLORS[method],
+                label=METHOD_LABELS[method])
+        ax.fill(angles, values, color=METHOD_COLORS[method], alpha=0.12)
+
+    ax.set_xticks(angles[:-1])
+    ax.set_xticklabels(dims, size=11, fontweight="500")
+    ax.set_yticks([1, 2, 3, 4, 5])
+    ax.set_yticklabels(["1", "2", "3", "4", "5"], size=8, color="#9CA3AF")
+    ax.set_ylim(0, 5)
+    ax.grid(color="#E5E7EB", linewidth=0.5)
+
+    ax.set_title("Graph 7 — Final RAG Method Comparison",
+                 fontweight="bold", pad=20, size=13)
+    ax.legend(loc="upper right", bbox_to_anchor=(1.3, 1.15), fontsize=10)
+
+    plt.tight_layout()
+    out = GRAPHS_DIR / "graph7_radar.png"
+    plt.savefig(out, dpi=150, bbox_inches="tight")
+    plt.close()
+    print(f"Saved → {out}")
+
+
+# ── Print comparison table ─────────────────────────────────────────────────────
+def print_summary_table(df: pd.DataFrame, radar_scores: dict):
+    print("\n── Final Summary ─────────────────────────────────────────────────────")
+    print(f"{'Method':<20} {'Avg Latency':>12} {'Avg Tokens':>12} {'Avg Cost (USD)':>15} {'Judge Score':>12}")
+    print("─" * 75)
+    for method, label in METHOD_LABELS.items():
+        subset = df[df["method"] == method]
+        if len(subset) == 0:
+            continue
+        lat   = subset["latency_s"].mean()
+        tok   = subset["total_tokens"].mean() if "total_tokens" in subset.columns else 0
+        cost  = subset["cost_usd"].mean()
+        score = subset["judge_score"].mean() if "judge_score" in subset.columns else "N/A"
+        score_str = f"{score:.2f}/5" if isinstance(score, float) else score
+        print(f"{label:<20} {lat:>11.2f}s {tok:>12.0f} {cost:>14.5f} {score_str:>12}")
+    print("─" * 75)
+
+    print("\n── Radar Scores (1-5 per dimension) ─────────────────────────────────")
+    header = f"{'Method':<20}" + "".join(f"{d[:14]:>16}" for d in RADAR_DIMENSIONS)
+    print(header)
+    print("─" * (20 + 16 * len(RADAR_DIMENSIONS)))
+    for method, method_scores in radar_scores.items():
+        row = f"{METHOD_LABELS[method]:<20}" + "".join(f"{s:>16.2f}" for s in method_scores)
+        print(row)
+
+
+# ── Main ───────────────────────────────────────────────────────────────────────
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--skip-scoring", action="store_true",
+                        help="Skip LLM-as-judge scoring (uses score=3 fallback)")
+    args = parser.parse_args()
+
+    if not LOGS_FILE.exists():
+        raise FileNotFoundError("logs.json not found. Run phases 0-3 first.")
+
+    runs, queries = load_results()
+    print(f"Loaded {len(runs)} run entries from logs.json")
+
+    if not args.skip_scoring:
+        print("\nRunning LLM-as-judge scoring ...")
+        runs = score_all_answers(runs, queries)
+        # Save scored runs back to logs
+        data = json.loads(LOGS_FILE.read_text())
+        data["runs"] = runs
+        LOGS_FILE.write_text(json.dumps(data, indent=2))
+        print("Scores saved to logs.json")
+
+    df = runs_to_df(runs)
+
+    print("\nGenerating graphs ...")
+    generate_latency_graph(df)
+    generate_cost_graph(df)
+
+    radar_scores = compute_radar_scores(df)
+    generate_radar_chart(radar_scores)
+    print_summary_table(df, radar_scores)
+
+    print(f"\nAll graphs saved to {GRAPHS_DIR}/")
+    print("Phase 4 complete.")

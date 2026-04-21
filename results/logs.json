@@ -1,0 +1,312 @@
+{
+  "created_at": "2026-04-16T14:31:52.592057",
+  "benchmark_queries": [
+    {
+      "id": "Q1",
+      "type": "exact_keyword",
+      "query": "Show me chicken soup recipes",
+      "description": "Simple keyword retrieval \u2014 tests basic recall"
+    },
+    {
+      "id": "Q2",
+      "type": "constraint_based",
+      "query": "Give me recipes that take under 30 minutes and have fewer than 6 ingredients",
+      "description": "Structured constraint \u2014 tests filtering logic"
+    },
+    {
+      "id": "Q3",
+      "type": "semantic_vague",
+      "query": "I want something warm and comforting for a rainy evening",
+      "description": "Vague semantic intent \u2014 tests fuzzy matching"
+    },
+    {
+      "id": "Q4",
+      "type": "multi_hop_relational",
+      "query": "What ingredients appear in both Italian and Asian recipes in this collection?",
+      "description": "Cross-entity reasoning \u2014 tests relational retrieval"
+    },
+    {
+      "id": "Q5",
+      "type": "aggregation",
+      "query": "What are the most common cooking techniques used in dessert recipes?",
+      "description": "Aggregation over the corpus \u2014 tests synthesis"
+    }
+  ],
+  "runs": [
+    {
+      "method": "vector_rag",
+      "query_id": "Q1",
+      "answer": "The chicken soup recipe available is:\n\n**Mulligatawny Soup**\n- Total time: 80 minutes\n- Ingredients include chopped onion, celery, carrot, butter, all-purpose flour, curry powder, chicken broth, apple, white rice, skinless boneless chicken breast, dried thyme, salt, ground black pepper, and heavy cream.\n- Instructions involve saut\u00e9ing vegetables, adding flour and curry, simmering with broth, and incorporating chicken and rice before serving with cream.\n\nThis is the only chicken soup recipe provided in the context.",
+      "latency_s": 3.469,
+      "prompt_tokens": 971,
+      "completion_tokens": 110,
+      "total_tokens": 1081,
+      "timestamp": "2026-04-16T14:33:08.654219",
+      "top_k": 5,
+      "chunk_strategy": "full",
+      "top_scores": [
+        0.6069283485412598,
+        0.4748780131340027,
+        0.4418962597846985,
+        0.42907479405403137,
+        0.42350757122039795
+      ],
+      "judge_score": 2,
+      "judge_reason": "The answer provides a specific recipe but does not directly address the request for chicken soup recipes, as Mulligatawny is a curry soup."
+    },
+    {
+      "method": "vector_rag",
+      "query_id": "Q2",
+      "answer": "Based on the provided context, the following recipes meet your criteria of taking under 30 minutes and having fewer than 6 ingredients:\n\n1. **Simple Summer Smoothie**\n   - Total time: 10 minutes\n   - Ingredients: 1 banana, 1 cup frozen strawberries, 1 cup frozen blueberries, 1 cup frozen cherries, 4 ice cubes, \u00bd cup orange juice, \u00be cup vanilla yogurt, \u00bd teaspoon honey (Optional) \n   - Note: While it has more than 6 ingredients, if you consider the optional honey, you can omit it to fit your criteria.\n\n2. **Quick Cantaloupe Juice**\n   - Total time: 10 minutes\n   - Ingredients: \u00bd cantaloupe - peeled, seeded, and cubed, \u00be cup milk, 1 tablespoon white sugar\n\nThese recipes are quick and simple, but please note that the **Simple Summer Smoothie** has more than 6 ingredients if you include all listed. If you strictly want recipes with fewer than 6 ingredients, only the **Quick Cantaloupe Juice** qualifies.",
+      "latency_s": 4.232,
+      "prompt_tokens": 954,
+      "completion_tokens": 223,
+      "total_tokens": 1177,
+      "timestamp": "2026-04-16T14:33:12.886919",
+      "top_k": 5,
+      "chunk_strategy": "full",
+      "top_scores": [
+        0.4138941764831543,
+        0.3950692415237427,
+        0.3924465775489807,
+        0.3919372856616974,
+        0.3910136818885803
+      ],
+      "judge_score": 3,
+      "judge_reason": "The answer provides one valid recipe but incorrectly includes another that exceeds the ingredient limit, affecting completeness."
+    },
+    {
+      "method": "vector_rag",
+      "query_id": "Q3",
+      "answer": "For a warm and comforting option on a rainy evening, I recommend making **Mulligatawny Soup**. This hearty soup features chicken, vegetables, and a blend of spices, making it perfect for cozying up. It takes about 80 minutes to prepare and includes ingredients like chicken broth, rice, and cream, which contribute to its comforting nature. Enjoy!",
+      "latency_s": 2.798,
+      "prompt_tokens": 1070,
+      "completion_tokens": 75,
+      "total_tokens": 1145,
+      "timestamp": "2026-04-16T14:33:15.686569",
+      "top_k": 5,
+      "chunk_strategy": "full",
+      "top_scores": [
+        0.31662851572036743,
+        0.28999826312065125,
+        0.2765500545501709,
+        0.27576762437820435,
+        0.2694903612136841
+      ],
+      "judge_score": 5,
+      "judge_reason": "The answer is relevant, specific about the recipe, and provides complete details about preparation and ingredients."
+    },
+    {
+      "method": "vector_rag",
+      "query_id": "Q4",
+      "answer": "The ingredient that appears in both the Italian recipe \"Dolce Pesca (Sweet Peaches)\" and the Asian recipe \"Cherry Chicken\" is white sugar.",
+      "latency_s": 1.754,
+      "prompt_tokens": 1154,
+      "completion_tokens": 31,
+      "total_tokens": 1185,
+      "timestamp": "2026-04-16T14:33:17.441631",
+      "top_k": 5,
+      "chunk_strategy": "full",
+      "top_scores": [
+        0.4112706482410431,
+        0.38422074913978577,
+        0.37373217940330505,
+        0.365276038646698,
+        0.35409462451934814
+      ],
+      "judge_score": 4,
+      "judge_reason": "The answer identifies a common ingredient and provides specific recipe names, but it could be improved by mentioning more ingredients or recipes."
+    },
+    {
+      "method": "vector_rag",
+      "query_id": "Q5",
+      "answer": "The context provided does not contain information about common cooking techniques used in dessert recipes. Therefore, I cannot answer your question based on the given context.",
+      "latency_s": 2.354,
+      "prompt_tokens": 1118,
+      "completion_tokens": 29,
+      "total_tokens": 1147,
+      "timestamp": "2026-04-16T14:33:19.797247",
+      "top_k": 5,
+      "chunk_strategy": "full",
+      "top_scores": [
+        0.48437759280204773,
+        0.4704858660697937,
+        0.46951478719711304,
+        0.45918095111846924,
+        0.45865559577941895
+      ],
+      "judge_score": 1,
+      "judge_reason": "The answer does not provide any relevant information or attempt to address the question about cooking techniques."
+    },
+    {
+      "method": "vectorless_rag",
+      "query_id": "Q1",
+      "answer": "Here is a chicken soup recipe:\n\n**Mulligatawny Soup**\n- **Total Time:** 80 minutes\n- **Ingredients:**\n  - \u00bd cup chopped onion\n  - 2 stalks celery, chopped\n  - 1 carrot, diced\n  - \u00bc cup butter\n  - 1 \u00bd tablespoons all-purpose flour\n  - 1 \u00bd teaspoons curry powder\n  - 4 cups chicken broth\n  - \u00bd apple, cored and chopped\n  - \u00bc cup white rice\n  - 1 skinless, boneless chicken breast half - cut into cubes\n  - 1 pinch dried thyme\n  - Salt and ground black pepper to taste\n  - \u00bd cup heavy cream, heated\n\n- **Instructions:**\n  1. Melt butter in a large soup pot over medium heat. \n  2. Add onions, celery, and carrot and saut\u00e9 until soft, about 5 to 7 minutes. \n  3. Add flour and curry, and cook for 5 more minutes, stirring frequently. \n  4. Add chicken broth, mix well, and bring to a boil. \n  5. Reduce heat and simmer for about 30 minutes. \n  6. Add apple, rice, chicken, thyme, salt, and pepper. Simmer until rice is tender, about 15 to 20 minutes. \n  7. Just before serving, stir in hot cream.",
+      "latency_s": 21.061,
+      "prompt_tokens": 25000,
+      "completion_tokens": 358,
+      "total_tokens": 25358,
+      "timestamp": "2026-04-16T14:36:23.392998",
+      "response_mode": "tree_summarize",
+      "judge_score": 2,
+      "judge_reason": "The answer provides a specific recipe but does not directly address the request for multiple chicken soup recipes."
+    },
+    {
+      "method": "vectorless_rag",
+      "query_id": "Q2",
+      "answer": "Here are some recipes that take under 30 minutes and have fewer than 6 ingredients:\n\n1. **Nectarine Salsa**\n   - **Total Time:** 25 minutes\n   - **Ingredients:** 2 nectarines, \u00bc medium red onion, \u00bc cup balsamic vinegar, 1 teaspoon white sugar, \u00bd teaspoon dried cilantro, \u00bd teaspoon kosher salt, black pepper to taste.\n\n2. **Bacon Wrapped Dates**\n   - **Total Time:** 25 minutes\n   - **Ingredients:** 16 fresh or dried pitted dates, 16 smoked almonds, 8 thick slices applewood-smoked bacon, halved crosswise, Reynolds Wrap\u00ae Aluminum Foil.\n\n3. **Grilled Avocados**\n   - **Total Time:** 15 minutes\n   - **Ingredients:** \u00bc cup olive oil, ground chipotle pepper, chili powder, 4 avocados, halved and pitted.\n\n4. **Burrata Bruschetta with Figs**\n   - **Total Time:** 15 minutes\n   - **Ingredients:** 12 Black Mission figs, 2 tablespoons balsamic vinegar, 2 tablespoons extra virgin olive oil, 6 ounces Burrata cheese, 6 slices Italian bread.\n\n5. **Avocado Toast (Vegan)**\n   - **Total Time:** 10 minutes\n   - **Ingredients:** 4 slices whole-grain bread, 1 avocado, 2 tablespoons chopped fresh parsley, 1 \u00bd teaspoons extra-virgin olive oil, \u00bd lemon, juiced, salt, and pepper to taste. \n\nThese recipes are quick and simple, perfect for a fast meal or snack!",
+      "latency_s": 11.034,
+      "prompt_tokens": 25000,
+      "completion_tokens": 378,
+      "total_tokens": 25378,
+      "timestamp": "2026-04-16T14:36:34.428372",
+      "response_mode": "tree_summarize",
+      "judge_score": 2,
+      "judge_reason": "The answer includes recipes that do not meet the ingredient constraint, as some have more than 6 ingredients."
+    },
+    {
+      "method": "vectorless_rag",
+      "query_id": "Q3",
+      "answer": "For a warm and comforting option on a rainy evening, consider making **Butternut Squash Soup with Persimmon**. This soup combines the sweetness of butternut squash and persimmons with savory ingredients like onion and carrots, creating a cozy dish perfect for chilly weather. \n\nAnother great choice is **Mulligatawny Soup**, which features a blend of chicken, rice, and spices, offering a hearty and flavorful experience. \n\nBoth soups are sure to provide warmth and comfort as you enjoy your evening indoors.",
+      "latency_s": 3.04,
+      "prompt_tokens": 25000,
+      "completion_tokens": 156,
+      "total_tokens": 25156,
+      "timestamp": "2026-04-16T14:36:37.469377",
+      "response_mode": "tree_summarize",
+      "judge_score": 5,
+      "judge_reason": "The answer is highly relevant, provides specific recipe names, and addresses the request for warm and comforting options comprehensively."
+    },
+    {
+      "method": "vectorless_rag",
+      "query_id": "Q4",
+      "answer": "The ingredients that appear in both Italian and Asian recipes in this collection are garlic and olive oil.",
+      "latency_s": 3.688,
+      "prompt_tokens": 25000,
+      "completion_tokens": 36,
+      "total_tokens": 25036,
+      "timestamp": "2026-04-16T14:36:41.158421",
+      "response_mode": "tree_summarize",
+      "judge_score": 2,
+      "judge_reason": "The answer provides some ingredients but lacks specificity about the recipes and does not confirm if these ingredients are indeed present in both cuisines."
+    },
+    {
+      "method": "vectorless_rag",
+      "query_id": "Q5",
+      "answer": "The most common cooking techniques used in dessert recipes include baking, mixing, and simmering. Baking is frequently employed for cakes, pies, and breads, while mixing is essential for combining ingredients in cookies, batters, and frostings. Simmering is often used for sauces, jams, and fruit preparations, allowing flavors to meld and ingredients to soften. Other techniques may include blending for smoothies and purees, and chilling for desserts that require setting, such as puddings and certain types of cakes.",
+      "latency_s": 2.524,
+      "prompt_tokens": 25000,
+      "completion_tokens": 154,
+      "total_tokens": 25154,
+      "timestamp": "2026-04-16T14:36:43.683796",
+      "response_mode": "tree_summarize",
+      "judge_score": 5,
+      "judge_reason": "The answer is relevant, specific in detailing various techniques and their applications, and complete in covering multiple aspects of dessert preparation."
+    },
+    {
+      "method": "kg_rag",
+      "query_id": "Q1",
+      "answer": "Based on the graph context, there is one recipe that can be categorized as a chicken soup:\n\n1. **Mulligatawny Soup**: This recipe includes chicken breast and chicken broth as key ingredients, which are essential components of a chicken soup. It also features other ingredients like apple, carrot, onion, and spices such as curry powder and dried thyme. The techniques used in this recipe include cooking, boiling, saut\u00e9ing, and simmering, which are typical methods for preparing soups.\n\nWhile there are other chicken recipes in the graph, such as Chicken Tenders and Cherry Chicken, they do not fall under the soup category. Therefore, Mulligatawny Soup is the only chicken soup recipe available in the provided context.",
+      "latency_s": 3.982,
+      "prompt_tokens": 1036,
+      "completion_tokens": 148,
+      "total_tokens": 1184,
+      "timestamp": "2026-04-17T00:30:14.434920",
+      "subgraph_nodes": 83,
+      "subgraph_edges": 115,
+      "retrieved_recipes": [
+        "Mulligatawny Soup",
+        "Fresh Figs and Chicken Thighs in Shallot-Balsamic Reduction",
+        "Cherry Chicken Salad",
+        "Prosciutto-Wrapped Chicken with Figs and Goat Cheese",
+        "Pork Tenderloin with Apples and Onions",
+        "Cherry Chicken",
+        "Chicken Tenders with Balsamic-Fig Sauce"
+      ],
+      "judge_score": 3,
+      "judge_reason": "The answer identifies one specific chicken soup recipe but lacks additional options and details that could enhance completeness."
+    },
+    {
+      "method": "kg_rag",
+      "query_id": "Q2",
+      "answer": "Based on the provided graph context, none of the recipes listed meet the criteria of taking under 30 minutes and having fewer than 6 ingredients. \n\nAll recipes contain a higher number of ingredients and involve more complex techniques that likely exceed a 30-minute preparation and cooking time. For example:\n\n- **Stuffed Leg of Lamb with Balsamic-Fig-Basil Sauce** has 14 ingredients.\n- **Cherry Winks** has 12 ingredients.\n- **Cherry Chicken** has 10 ingredients.\n- **Old Time Mincemeat Pie** has 10 ingredients.\n- **Spiced Applesauce Bread** has 13 ingredients.\n- **Dried Cherry Cake** has 12 ingredients.\n- **Fig Cake II** has 13 ingredients.\n\nIf you're looking for quick and simple recipes, you might want to consider searching for specific quick recipes or those with fewer ingredients that are not listed in the current context.",
+      "latency_s": 6.14,
+      "prompt_tokens": 1108,
+      "completion_tokens": 185,
+      "total_tokens": 1293,
+      "timestamp": "2026-04-17T00:30:20.576066",
+      "subgraph_nodes": 123,
+      "subgraph_edges": 209,
+      "retrieved_recipes": [
+        "Stuffed Leg of Lamb with Balsamic-Fig-Basil Sauce",
+        "Old Time Mincemeat Pie",
+        "Fig Cake II",
+        "Spiced Applesauce Bread",
+        "Cherry Chicken",
+        "Fig Cake I",
+        "Fig and Whiskey Cupcakes",
+        "Cherry Winks",
+        "Mulligatawny Soup",
+        "Dried Cherry Cake"
+      ],
+      "judge_score": 4,
+      "judge_reason": "The answer correctly identifies that none of the listed recipes meet the criteria, but it lacks specific examples of recipes that do meet the requirements."
+    },
+    {
+      "method": "kg_rag",
+      "query_id": "Q3",
+      "answer": "For a warm and comforting dish on a rainy evening, I recommend trying the **Fresh Fig and Prosciutto Pasta Sauce**. This recipe combines the rich flavors of prosciutto and figs, creating a savory and slightly sweet sauce that pairs beautifully with pasta. \n\nThe preparation involves techniques like simmering and reducing, which help to develop deep flavors, while the addition of milk and butter adds creaminess to the sauce. The use of lemon zest and lemon pepper seasoning provides a refreshing brightness that balances the richness, making it a well-rounded dish.\n\nTo make it even more comforting, you can serve it over your favorite pasta, allowing the sauce to cling to the noodles, creating a satisfying meal perfect for a cozy evening indoors. Enjoy the warmth and comfort this dish brings!",
+      "latency_s": 3.879,
+      "prompt_tokens": 237,
+      "completion_tokens": 154,
+      "total_tokens": 391,
+      "timestamp": "2026-04-17T00:30:24.456894",
+      "subgraph_nodes": 16,
+      "subgraph_edges": 15,
+      "retrieved_recipes": [
+        "Fresh Fig and Prosciutto Pasta Sauce"
+      ],
+      "judge_score": 4,
+      "judge_reason": "The answer provides a specific recipe and details about its preparation, but it could include more options or variations for a rainy evening."
+    },
+    {
+      "method": "kg_rag",
+      "query_id": "Q4",
+      "answer": "In the provided recipe collection, there are no ingredients that appear in both Italian and Asian recipes. The only Italian recipes present are \"Risotto with Fresh Figs and Prosciutto\" and \"Burrata Bruschetta with Figs,\" which use ingredients like vegetable broth, olive oil, pecorino-romano cheese, fresh figs, and burrata cheese.\n\nHowever, there are no Asian recipes listed in the context provided. Therefore, it is not possible to identify any common ingredients between Italian and Asian cuisines based on the current recipe collection. If you have specific Asian recipes in mind, please provide them, and I can help identify any overlapping ingredients.",
+      "latency_s": 2.545,
+      "prompt_tokens": 1068,
+      "completion_tokens": 132,
+      "total_tokens": 1200,
+      "timestamp": "2026-04-17T00:30:27.002855",
+      "subgraph_nodes": 86,
+      "subgraph_edges": 116,
+      "retrieved_recipes": [
+        "Burrata Bruschetta with Figs",
+        "Easy Apple Crisp with Oat Topping",
+        "Apple Crisp - Perfect and Easy",
+        "Easy Apple Crisp with Pie Filling",
+        "Fried Apple Pies",
+        "Fresh Cherry Crisp",
+        "Cherry Pie with Almond Crumb Topping",
+        "Cherry Chicken",
+        "Risotto with Fresh Figs and Prosciutto"
+      ],
+      "judge_score": 4,
+      "judge_reason": "The answer is relevant and specific about the Italian recipes but lacks details on Asian recipes, which affects completeness."
+    },
+    {
+      "method": "kg_rag",
+      "query_id": "Q5",
+      "answer": "The most common cooking techniques used in dessert recipes from the provided context are:\n\n1. **Bake** - Used in several dessert recipes such as Apple-Cranberry Crostada, Apple Crisp, Easy Apple Crisp with Pie Filling, and many others.\n2. **Stir** - Found in recipes like Apple Turnovers, Caramel Apples, and Chocolate Covered Cherry Cookies.\n3. **Combine** - Used in recipes such as Easy Apple Cider and Fresh Cherry Crisp.\n4. **Mix** - Present in recipes like Easy Apple Crisp with Oat Topping and Chocolate Covered Cherry Cookies.\n5. **Melt** - Found in recipes like Apple Hand Pies and Caramel Apples.\n\nThese techniques are frequently utilized in various dessert recipes, indicating their importance in dessert preparation.",
+      "latency_s": 4.604,
+      "prompt_tokens": 1822,
+      "completion_tokens": 156,
+      "total_tokens": 1978,
+      "timestamp": "2026-04-17T00:37:08.958809",
+      "subgraph_nodes": 80,
+      "subgraph_edges": 0,
+      "judge_score": 5,
+      "judge_reason": "The answer is highly relevant, cites specific dessert recipes for each technique, and comprehensively covers the common cooking techniques used in dessert recipes."
+    }
+  ]
+}
